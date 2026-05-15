@@ -108,3 +108,8 @@ The final dashboard was built in Google Looker Studio connected to BigQuery and 
 | Avg Order Value | €2.6M |
 | Avg Product Price | €100.04 |
 | Avg Growth % | 107.35% |
+
+--- 
+
+## 🔗 Live Dashboard
+[View Dashboard on Looker Studio](https://your-looker-studio-link-here)
