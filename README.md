@@ -112,4 +112,4 @@ The final dashboard was built in Google Looker Studio connected to BigQuery and 
 --- 
 
 ## 🔗 Live Dashboard
-[View Dashboard on Looker Studio](https://your-looker-studio-link-here)
+[View Dashboard on Looker Studio]([https://your-looker-studio-link-here](https://datastudio.google.com/reporting/8cad7480-5da6-4236-8434-3ea1149075e8/page/tEnnC))
